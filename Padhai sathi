@@ -4,24 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Padhai Sathi: a community where everyone learns together and helps each other.">
-  <title>Padhai Sathi – Learn together</title>
-  <style>
-    body{
-      background-color: rgb(222, 222, 222);
-    }
-    h2{
-      color: rgb(26, 208, 208);
-    }
-    h3{
-      color: rgb(74, 159, 131);
-    }
-    #p1{
-      color: rgb(80, 80, 80);
-    }
-  </style>
+  <title>Padhai Sathi - Learn together</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+<centre>
+  <header>
     <h1><a href="index.html">Padhai Sathi</a></h1>
     <nav aria-label="Main navigation">
       <ul>
@@ -38,7 +26,7 @@
       <a href="signup.html">Join</a>
     </p>
   </header>
-
+</centre>
   <main>
 
   
@@ -190,7 +178,7 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <p id="p1">&copy; 2026 Padhai Sathi. Learn together.</p>
+    <p>&copy; 2026 Padhai Sathi. Learn together -- Rivierahack</p>
   </footer>
 
 </body>
