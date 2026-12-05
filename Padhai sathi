@@ -5,28 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Padhai Sathi: a community where everyone learns together and helps each other.">
   <title>Padhai Sathi - Learn together</title>
-  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
-<centre>
   <header>
-    <h1><a href="index.html">Padhai Sathi</a></h1>
+    <h1 style="text-align: center;"><a href="index.html">Padhai Sathi</a></h1>
     <nav aria-label="Main navigation">
       <ul>
-        <li><a href="#how-it-works">How it works</a></li>
-        <li><a href="#topics">Topics</a></li>
-        <li><a href="#questions">Questions</a></li>
-        <li><a href="ask.html">Ask</a></li>
-        <li><a href="#community">Community</a></li>
-        <li><a href="#guidelines">Guidelines</a></li>
+        <li style="text-align: center;"><a href="#how-it-works">How it works</a></li>
+        <li style="text-align: center;"><a href="#topics">Topics</a></li>
+        <li style="text-align: center;"><a href="questions.html">Questions</a></li>
+        <li style="text-align: center;"><a href="ask.html">Ask</a></li>
+        <li style="text-align: center;"><a href="#community">Community</a></li>
+        <li style="text-align: center;"><a href="#guidelines">Guidelines</a></li>
       </ul>
     </nav>
-    <p>
+    <p id="auth-links">
       <a href="login.html">Log in</a>
       <a href="signup.html">Join</a>
     </p>
   </header>
-</centre>
+  <script src="../static/auth.js"></script>
   <main>
 
   
@@ -38,7 +37,7 @@
       </p>
       <p>
         <a href="signup.html">Join the community</a>
-        <a href="#questions">Browse questions</a>
+        <a href="questions.html">Browse questions</a>
       </p>
 
       <form action="search.html" method="get" role="search">
@@ -76,13 +75,7 @@
       <h2>Explore topics</h2>
       <p>Learning isn't limited to school. Pick any area.</p>
       <ul>
-        <li><a href="topic.html?t=school-subjects">School subjects</a></li>
-        <li><a href="topic.html?t=languages">Languages</a></li>
-        <li><a href="topic.html?t=technology">Technology and coding</a></li>
-        <li><a href="topic.html?t=arts-music">Arts and music</a></li>
-        <li><a href="topic.html?t=careers">Careers and skills</a></li>
-        <li><a href="topic.html?t=life-skills">Life skills</a></li>
-        <li><a href="topic.html?t=exam-prep">Exam preparation</a></li>
+      
         <li><a href="topics.html">See all topics</a></li>
       </ul>
     </section>
