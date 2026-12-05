@@ -4,35 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Join - Padhai Sathi</title>
-  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
 
 
   <header>
-    <h1><a href="index.html">Padhai Sathi</a></h1>
+    <h1 style="text-align: center;"><a href="index.html">Padhai Sathi</a></h1>
     <nav aria-label="Main navigation">
       <ul>
-        <li><a href="index.html#how-it-works">How it works</a></li>
-        <li><a href="index.html#topics">Topics</a></li>
-        <li><a href="index.html#questions">Questions</a></li>
-        <li><a href="ask.html">Ask</a></li>
-        <li><a href="index.html#community">Community</a></li>
-        <li><a href="index.html#guidelines">Guidelines</a></li>
+        <li style="text-align: center;"><a href="index.html#how-it-works">How it works</a></li>
+        <li style="text-align: center;"><a href="index.html#topics">Topics</a></li>
+        <li style="text-align: center;"><a href="questions.html">Questions</a></li>
+        <li style="text-align: center;"><a href="ask.html">Ask</a></li>
+        <li style="text-align: center;"><a href="index.html#community">Community</a></li>
+        <li style="text-align: center;"><a href="index.html#guidelines">Guidelines</a></li>
       </ul>
     </nav>
-    <p>
+    <p id="auth-links">
       <a href="login.html">Log in</a>
       <a href="signup.html" aria-current="page">Join</a>
     </p>
   </header>
+  <script src="../static/auth.js"></script>
 
   <main>
     <section id="signup">
       <h2>Join Padhai Sathi</h2>
       <p>Create a free account to ask questions, answer others and join study circles. Everyone is welcome, at any age and any level.</p>
 
-      <form action="signup-submit.html" method="post">
+      <form action="signup-submit.html" method="POST">
 
         <p>
           <label for="name">Display name</label><br>
