@@ -1,9 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><title>Padhai Sathi</title></head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Padhai Sathi: a community where everyone learns together and helps each other.">
+  <title>Padhai Sathi – Learn together</title>
+</head>
 <body>
-    <h1 style="text-align: center;">Padhai Sathi</h1>
-    <h3 style="text-align: center;">'Learn together, Learn better'</h3>
-    <p style="text-align: center;">Padhai Sathi is a --- that helps people learn and connect with different people to teach eachother their knowledge.</p>
+
+
+  <header>
+    <h1><a href="index.html">Padhai Sathi</a></h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#questions">Questions</a></li>
+        <li><a href="ask.html">Ask</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#guidelines">Guidelines</a></li>
+      </ul>
+    </nav>
+    <p>
+      <a href="login.html">Log in</a>
+      <a href="signup.html">Join</a>
+    </p>
+  </header>
+
+  <main>
+
+  
+    <section id="hero">
+      <h2>Learn anything. Help anyone.</h2>
+      <p>
+        Padhai Sathi is a place where everyone is both a student and a mentor.
+        Ask what you're curious about, share what you know, and grow together.
+      </p>
+      <p>
+        <a href="signup.html">Join the community</a>
+        <a href="#questions">Browse questions</a>
+      </p>
+
+      <form action="search.html" method="get" role="search">
+        <label for="search">Search for something to learn</label>
+        <input type="search" id="search" name="q" placeholder="e.g. fractions, Python, guitar chords">
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+   
+    <section id="how-it-works">
+      <h2>How it works</h2>
+      <ol>
+        <li>
+          <h3>Ask</h3>
+          <p>Post a question on any subject. No question is too small.</p>
+        </li>
+        <li>
+          <h3>Answer</h3>
+          <p>Anyone who knows something can reply and explain it their way.</p>
+        </li>
+        <li>
+          <h3>Say thanks</h3>
+          <p>Mark helpful answers and thank the person who helped you.</p>
+        </li>
+        <li>
+          <h3>Pass it on</h3>
+          <p>Next time, help someone else. Everyone has something to teach.</p>
+        </li>
+      </ol>
+    </section>
+
+   
+    <section id="topics">
+      <h2>Explore topics</h2>
+      <p>Learning isn't limited to school. Pick any area.</p>
+      <ul>
+        <li><a href="topic.html?t=school-subjects">School subjects</a></li>
+        <li><a href="topic.html?t=languages">Languages</a></li>
+        <li><a href="topic.html?t=technology">Technology and coding</a></li>
+        <li><a href="topic.html?t=arts-music">Arts and music</a></li>
+        <li><a href="topic.html?t=careers">Careers and skills</a></li>
+        <li><a href="topic.html?t=life-skills">Life skills</a></li>
+        <li><a href="topic.html?t=exam-prep">Exam preparation</a></li>
+        <li><a href="topics.html">See all topics</a></li>
+      </ul>
+    </section>
+
+    
+    <section id="questions">
+      <h2>Recent questions</h2>
+
+      <article>
+        <h3><a href="question.html?id=1">Sample question title goes here?</a></h3>
+        <p>Short preview of the question text...</p>
+        <footer>
+          <p>
+            Asked by <a href="profile.html?u=example">Username</a>
+            in <a href="topic.html?t=example">Topic</a>
+            · <time datetime="2026-12-05">5 Dec 2026</time>
+          </p>
+          <p>3 answers · Needs more help</p>
+        </footer>
+      </article>
+
+      <article>
+        <h3><a href="question.html?id=2">Another sample question?</a></h3>
+        <p>Short preview of the question text...</p>
+        <footer>
+          <p>
+            Asked by <a href="profile.html?u=example2">Username</a>
+            in <a href="topic.html?t=example">Topic</a>
+            · <time datetime="2026-12-04">4 Dec 2026</time>
+          </p>
+          <p>0 answers · Be the first to help</p>
+        </footer>
+      </article>
+
+      <p><a href="questions.html">See all questions</a></p>
+      <p>Reading is open to everyone. <a href="login.html">Log in</a> to answer or ask.</p>
+    </section>
+
+   
+    <section id="ask">
+      <h2>Ask a question</h2>
+      <p>You need an account to ask questions, answer others, or join study circles. It's free.</p>
+      <p>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Create an account</a>
+      </p>
+      <p>Already logged in? <a href="ask.html">Go to the question form</a></p>
+    </section>
+
+   
+    <section id="community">
+      <h2>Our community</h2>
+      <p>Learners and helpers from every age and background.</p>
+
+      <h3>Helpful this week</h3>
+      <ul>
+        <li><a href="profile.html?u=example">Username</a> – helped 5 people with Math</li>
+        <li><a href="profile.html?u=example2">Username</a> – helped 3 people with English</li>
+      </ul>
+
+      <h3>Study circles</h3>
+      <p>Small groups that learn the same thing together.</p>
+      <ul>
+        <li><a href="circle.html?id=1">Beginner Python circle</a></li>
+        <li><a href="circle.html?id=2">Class 10 Science circle</a></li>
+      </ul>
+      <p><a href="login.html">Log in</a> to join or start a circle.</p>
+    </section>
+
+    
+    <section id="guidelines">
+      <h2>Our guidelines</h2>
+      <ul>
+        <li>Be kind. Everyone here is learning.</li>
+        <li>Explain, don't just give answers.</li>
+        <li>There are no rankings. We learn together, not against each other.</li>
+        <li>Respect all ages, languages and levels.</li>
+        <li>Say thanks when someone helps you.</li>
+      </ul>
+      <p><a href="guidelines.html">Read the full guidelines</a></p>
+    </section>
+
+  </main>
+
+  
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="guidelines.html">Guidelines</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>&copy; 2026 Padhai Sathi. Learn together.</p>
+  </footer>
+
 </body>
 </html>
