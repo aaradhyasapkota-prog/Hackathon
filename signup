@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join - Padhai Sathi</title>
+</head>
+<body>
+
+
+  <header>
+    <h1><a href="index.html">Padhai Sathi</a></h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html#how-it-works">How it works</a></li>
+        <li><a href="index.html#topics">Topics</a></li>
+        <li><a href="index.html#questions">Questions</a></li>
+        <li><a href="ask.html">Ask</a></li>
+        <li><a href="index.html#community">Community</a></li>
+        <li><a href="index.html#guidelines">Guidelines</a></li>
+      </ul>
+    </nav>
+    <p>
+      <a href="login.html">Log in</a>
+      <a href="signup.html" aria-current="page">Join</a>
+    </p>
+  </header>
+
+  <main>
+    <section id="signup">
+      <h2>Join Padhai Sathi</h2>
+      <p>Create a free account to ask questions, answer others and join study circles. Everyone is welcome, at any age and any level.</p>
+
+      <form action="signup-submit.html" method="post">
+
+        <p>
+          <label for="name">Display name</label><br>
+          <input type="text" id="name" name="name" required autocomplete="nickname" placeholder="How others will see you">
+        </p>
+
+        <p>
+          <label for="email">Email address</label><br>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </p>
+
+        <p>
+          <label for="password">Password</label><br>
+          <input type="password" id="password" name="password" required minlength="8" autocomplete="new-password" aria-describedby="password-hint">
+          <br><small id="password-hint">At least 8 characters.</small>
+        </p>
+
+        <p>
+          <label for="confirm-password">Confirm password</label><br>
+          <input type="password" id="confirm-password" name="confirm_password" required minlength="8" autocomplete="new-password">
+        </p>
+
+        <fieldset>
+          <legend>What would you like to do here? (choose any)</legend>
+          <p>
+            <input type="checkbox" id="role-learn" name="interests" value="learn" checked>
+            <label for="role-learn">Learn something new</label>
+          </p>
+          <p>
+            <input type="checkbox" id="role-help" name="interests" value="help">
+            <label for="role-help">Help others learn</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="topics">Topics you're interested in (optional)</label><br>
+          <input type="text" id="topics" name="topics" placeholder="e.g. Math, guitar, Python">
+        </p>
+
+        <p>
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">
+            I agree to the <a href="guidelines.html">community guidelines</a>,
+            <a href="terms.html">terms</a> and <a href="privacy.html">privacy policy</a>.
+          </label>
+        </p>
+
+        <p><button type="submit">Create account</button></p>
+      </form>
+
+      <p>Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+
+ 
+  <footer>
+    <nav aria-label="Footer navigation">
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="guidelines.html">Guidelines</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>&copy; 2026 Padhai Sathi. Learn together.</p>
+  </footer>
+
+</body>
+</html>
